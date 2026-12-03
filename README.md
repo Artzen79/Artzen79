@@ -4,11 +4,6 @@
 
 *Building ideas into real-world applications.*
 
-\
-
-
-\</div>
-
 ---
 
 ## 🙋‍♂️ About Me
