@@ -12,9 +12,6 @@ Building ideas into real-world applications.
   <a href="https://github.com/Artzen79">
     <img src="https://img.shields.io/badge/GitHub-Artzen79-181717?style=for-the-badge&logo=github" />
   </a>
-  <a href="https://github.com/Artzen79/portfolio">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
 </p>
 
 </div>
