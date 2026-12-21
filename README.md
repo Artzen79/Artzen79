@@ -1,6 +1,10 @@
- <div align="center">
+<div align="center">
 
 # 👋 Hi, I'm Weerawat Boonwan
+
+<p align="center">
+  <img src="./img/IMG_4998.jpg" alt="Profile Picture" width="180" />
+</p>
 
 ### 💻 Computer Science Student | Aspiring Software Developer, QA Tester & System Analyst
 
