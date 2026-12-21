@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Weerawat Boonwan
 
-### 💻 Computer Science Student | Aspiring Full-Stack Developer
+### 💻 Computer Science Student | Aspiring Software Developer, QA Tester & System Analyst
 
 **Kasetsart University, Sriracha Campus**
 
